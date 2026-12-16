@@ -1,0 +1,24 @@
+# secrets
+.env
+*.env
+!.env.example
+
+# runtime data (user CVs, reports, DB)
+backend/data/
+*.db
+*.db-wal
+*.db-shm
+
+# python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# models / artifacts
+*.joblib
+
+# flutter
+mobile/build/
+mobile/.dart_tool/

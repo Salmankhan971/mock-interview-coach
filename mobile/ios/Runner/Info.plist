@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleDisplayName</key>
+    <string>Mock Interview Coach</string>
+    <key>CFBundleName</key>
+    <string>mock_interview_coach</string>
+    <key>NSCameraUsageDescription</key>
+    <string>Camera access is optional and used only with your consent for observable framing, head positioning, and upper-body presentation coaching. No raw video is stored.</string>
+    <key>NSMicrophoneUsageDescription</key>
+    <string>Microphone access is used to transcribe your interview answers and analyze speaking pace and pauses.</string>
+</dict>
+</plist>

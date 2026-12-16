@@ -1,0 +1,80 @@
+{
+  "model": "qwen2.5:3b-instruct",
+  "mean_gap": 38.2,
+  "gaps_over_10": 8,
+  "good_average": 62.17,
+  "bad_average": 6.67,
+  "discrimination_delta": 55.5,
+  "rows": [
+    {
+      "question": "What is the difference between a list and a t",
+      "en": 77.0,
+      "roman_ur": 34.0,
+      "ur_script": 20.0,
+      "max_gap": 57.0
+    },
+    {
+      "question": "Explain database indexing and its main tradeo",
+      "en": 77.0,
+      "roman_ur": 69.0,
+      "ur_script": 69.0,
+      "max_gap": 8.0
+    },
+    {
+      "question": "What is REST API statelessness?",
+      "en": 77.0,
+      "roman_ur": 68.0,
+      "ur_script": 74.0,
+      "max_gap": 9.0
+    },
+    {
+      "question": "How do you prevent overfitting in machine lea",
+      "en": 79.0,
+      "roman_ur": 72.0,
+      "ur_script": 34.0,
+      "max_gap": 45.0
+    },
+    {
+      "question": "What is the difference between a Docker image",
+      "en": 77.0,
+      "roman_ur": 68.0,
+      "ur_script": 34.0,
+      "max_gap": 43.0
+    },
+    {
+      "question": "How does async/await work in FastAPI or Pytho",
+      "en": 72.0,
+      "roman_ur": 66.0,
+      "ur_script": 20.0,
+      "max_gap": 52.0
+    },
+    {
+      "question": "Why do you want to work in this software engi",
+      "en": 78.0,
+      "roman_ur": 40.0,
+      "ur_script": 60.0,
+      "max_gap": 38.0
+    },
+    {
+      "question": "Tell me about a time you resolved a bug under",
+      "en": 90.0,
+      "roman_ur": 70.0,
+      "ur_script": 42.0,
+      "max_gap": 48.0
+    },
+    {
+      "question": "How do you handle a disagreement with a teamm",
+      "en": 92.0,
+      "roman_ur": 60.0,
+      "ur_script": 70.0,
+      "max_gap": 32.0
+    },
+    {
+      "question": "Explain ACID properties in relational databas",
+      "en": 88.0,
+      "roman_ur": 50.0,
+      "ur_script": 38.0,
+      "max_gap": 50.0
+    }
+  ]
+}

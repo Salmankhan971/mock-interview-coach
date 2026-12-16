@@ -1,0 +1,102 @@
+[
+  {
+    "question": "What is the difference between a list and a tuple in Python?",
+    "category": "technical_knowledge",
+    "expected_answer_concepts": ["mutable", "immutable", "performance", "hashable"],
+    "answers": {
+      "en": "A list is mutable while a tuple is immutable, so tuples are hashable and slightly faster.",
+      "roman_ur": "List mutable hoti hai jabke tuple immutable hota hai, is liye tuple hashable aur thora faster hota hai.",
+      "ur_script": "لسٹ میوٹیبل ہوتی ہے جبکہ ٹپل ایمیوٹیبل ہوتا ہے اس لیے ٹپل ہیش ایبل اور تھوڑا تیز ہوتا ہے۔"
+    }
+  },
+  {
+    "question": "Explain database indexing and its main tradeoff.",
+    "category": "technical_knowledge",
+    "expected_answer_concepts": ["faster reads", "B-tree", "slower writes", "storage overhead"],
+    "answers": {
+      "en": "Indexes use structures like B-trees to speed up SELECT queries, at the cost of extra storage and slower INSERT/UPDATE writes.",
+      "roman_ur": "Indexing B-tree structure se SELECT queries ko tez karti hai, lekin is se extra storage aur INSERT/UPDATE writes thori slow ho jati hain.",
+      "ur_script": "انڈیکسنگ بی ٹری اسٹرکچر کے ذریعے ریڈ کوئریز کو تیز کرتی ہے لیکن اس سے اضافی اسٹوریج اور رائٹ آپریشنز سست ہو جاتے ہیں۔"
+    }
+  },
+  {
+    "question": "What is REST API statelessness?",
+    "category": "technical_knowledge",
+    "expected_answer_concepts": ["no server session state", "self-contained request", "scalability"],
+    "answers": {
+      "en": "Statelessness means the server does not store client session state between requests; each request carries auth and context, which improves scalability.",
+      "roman_ur": "Statelessness ka matlab hai server requests ke darmiyan client session state store nahi karta; har request mein auth aur context hota hai jis se scalability barhti hai.",
+      "ur_script": "اسٹیٹ لیس نیس کا مطلب ہے کہ سرور درخواستوں کے درمیان کلائنٹ کی حالت محفوظ نہیں رکھتا اور ہر درخواست مکمل معلومات ساتھ لاتی ہے جس سے اسکیل ایبلٹی بڑھتی ہے۔"
+    }
+  },
+  {
+    "question": "How do you prevent overfitting in machine learning?",
+    "category": "technical_knowledge",
+    "expected_answer_concepts": ["cross-validation", "regularization", "more data", "early stopping"],
+    "answers": {
+      "en": "We prevent overfitting using cross-validation, L1/L2 regularization, early stopping, and training on more diverse data.",
+      "roman_ur": "Overfitting rokne ke liye hum cross-validation, regularization, early stopping aur zyada diverse training data use karte hain.",
+      "ur_script": "اوور فٹنگ سے بچنے کے لیے ہم کراس ویلیڈیشن، ریگولرائزیشن، ارلی اسٹاپنگ اور زیادہ متنوع ڈیٹا استعمال کرتے ہیں۔"
+    }
+  },
+  {
+    "question": "What is the difference between a Docker image and a container?",
+    "category": "technical_knowledge",
+    "expected_answer_concepts": ["read-only template", "running instance", "isolation"],
+    "answers": {
+      "en": "A Docker image is a read-only template with dependencies, whereas a container is a running isolated instance created from that image.",
+      "roman_ur": "Docker image ek read-only template hota hai jisme dependencies hoti hain, jabke container us image ka ek running isolated instance hota hai.",
+      "ur_script": "ڈاکر امیج ایک ریڈ اونلی ٹیمپلیٹ ہے جبکہ کنٹینر اس امیج سے چلنے والا ایک الگ تھلگ رننگ انسٹینس ہوتا ہے۔"
+    }
+  },
+  {
+    "question": "How does async/await work in FastAPI or Python?",
+    "category": "technical_knowledge",
+    "expected_answer_concepts": ["event loop", "non-blocking I/O", "concurrency"],
+    "answers": {
+      "en": "Async/await uses an event loop so I/O-bound tasks yield control while waiting, allowing high concurrency without blocking threads.",
+      "roman_ur": "Async/await event loop use karta hai taake I/O wait ke dauran task control yield kare aur threads block kiye baghair high concurrency mile.",
+      "ur_script": "ایسنک اوویٹ ایونٹ لوپ استعمال کرتا ہے تاکہ ان پٹ آؤٹ پٹ کے انتظار کے دوران تھریڈ بلاک نہ ہو اور بیک وقت کئی درخواستیں چل سکیں۔"
+    }
+  },
+  {
+    "question": "Why do you want to work in this software engineering role?",
+    "category": "introduction",
+    "expected_answer_concepts": ["role motivation", "relevant skills", "growth"],
+    "answers": {
+      "en": "I enjoy building reliable backend and mobile systems, my Python and Flutter skills match your stack, and I want to grow with a product-focused team.",
+      "roman_ur": "Mujhe reliable backend aur mobile systems banana pasand hai, meri Python aur Flutter skills aap ke stack se match karti hain aur main ek product team ke sath grow karna chahta hoon.",
+      "ur_script": "مجھے قابل اعتماد بیک اینڈ اور موبائل سسٹمز بنانا پسند ہے، میری پائتھن اور فلٹر مہارتیں اس رول سے مطابقت رکھتی ہیں اور میں اس ٹیم کے ساتھ سیکھنا چاہتا ہوں۔"
+    }
+  },
+  {
+    "question": "Tell me about a time you resolved a bug under a tight deadline.",
+    "category": "behavioral",
+    "expected_answer_concepts": ["situation", "task", "action", "result"],
+    "answers": {
+      "en": "Before a release, our API timed out under load. My task was to find the bottleneck. I profiled the queries, added a missing index, and cut latency by 70 percent.",
+      "roman_ur": "Release se pehle hamari API load par timeout ho rahi thi. Mera task bottleneck dhoondhna tha. Maine queries profile ki, missing index lagaya aur latency 70 percent kam ho gayi.",
+      "ur_script": "ریلیز سے پہلے ہماری اے پی آئی لوڈ پر سست ہو گئی تھی۔ میرا کام مسئلہ تلاش کرنا تھا۔ میں نے کوئریز کی جانچ کی، مسنگ انڈیکس شامل کیا اور رفتار بہتر ہو گئی۔"
+    }
+  },
+  {
+    "question": "How do you handle a disagreement with a teammate on architecture?",
+    "category": "situational",
+    "expected_answer_concepts": ["listen", "tradeoffs", "data or prototype", "alignment"],
+    "answers": {
+      "en": "I listen to their reasoning, compare both options against scalability and maintenance tradeoffs, run a small benchmark if needed, and align on what best fits the team.",
+      "roman_ur": "Main unki baat ghaur se sunta hoon, dono options ke scalability aur maintenance tradeoffs compare karta hoon, zaroorat ho toh chota benchmark bana kar team ke liye best decision par agree karta hoon.",
+      "ur_script": "میں ان کا مؤقف سنتا ہوں، دونوں آپشنز کے فوائد اور نقصانات کا موازنہ کرتا ہوں اور ضرورت پڑنے پر چھوٹے ٹیسٹ کے ذریعے مشترکہ فیصلے پر پہنچتا ہوں۔"
+    }
+  },
+  {
+    "question": "Explain ACID properties in relational databases.",
+    "category": "technical_knowledge",
+    "expected_answer_concepts": ["Atomicity", "Consistency", "Isolation", "Durability"],
+    "answers": {
+      "en": "ACID stands for Atomicity (all or nothing), Consistency (valid state), Isolation (concurrent transactions don't corrupt each other), and Durability (committed data persists).",
+      "roman_ur": "ACID ka matlab Atomicity (ya sab ya kuch nahi), Consistency (valid state), Isolation (concurrent transactions ek doosre ko corrupt na karein), aur Durability (committed data mehfooz rahe) hai.",
+      "ur_script": "ایسڈ سے مراد ایٹومیسیٹی، کنسسٹینسی، آئسولیشن اور ڈیوریبلٹی ہے جو ڈیٹابیس ٹرانزیکشنز کو محفوظ اور درست رکھتی ہیں۔"
+    }
+  }
+]

@@ -1,0 +1,44 @@
+[
+  {
+    "id": "bi-01",
+    "category": "english_only",
+    "reference": "My name is Ali and I am studying Computer Science.",
+    "expected_language": "en",
+    "expected_terms": []
+  },
+  {
+    "id": "bi-02",
+    "category": "roman_urdu",
+    "reference": "Mera naam Ali hai aur main Computer Science ka student hoon.",
+    "expected_language": "mixed",
+    "expected_terms": []
+  },
+  {
+    "id": "bi-03",
+    "category": "urdu_english_mixed",
+    "reference": "Flutter aik framework hai jo cross-platform mobile apps banane ke liye use hota hai.",
+    "expected_language": "mixed",
+    "expected_terms": ["Flutter"]
+  },
+  {
+    "id": "bi-04",
+    "category": "urdu_english_mixed",
+    "reference": "Machine Learning mein hum data se patterns learn karte hain.",
+    "expected_language": "mixed",
+    "expected_terms": ["Machine Learning"]
+  },
+  {
+    "id": "bi-05",
+    "category": "urdu_script_with_tech",
+    "reference": "میں Python اور FastAPI کے ذریعے REST API بناتا ہوں۔",
+    "expected_language": "mixed",
+    "expected_terms": ["Python", "FastAPI", "REST API", "API"]
+  },
+  {
+    "id": "bi-06",
+    "category": "urdu_script_only",
+    "reference": "میرا نام سارہ ہے اور میں سافٹ ویئر انجینئرنگ کی طالبہ ہوں۔",
+    "expected_language": "ur_script",
+    "expected_terms": []
+  }
+]

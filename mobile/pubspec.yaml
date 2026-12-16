@@ -1,0 +1,34 @@
+name: mock_interview_coach
+description: Free & Open-Source Bilingual (Urdu + English) AI Mock Interview Coach.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_riverpod: ^2.6.1
+  go_router: ^14.6.2
+  dio: ^5.7.0
+  web_socket_channel: ^3.0.1
+  camera: ^0.11.0+2
+  google_mlkit_face_detection: ^0.12.0
+  google_mlkit_pose_detection: ^0.13.0
+  record: ^5.2.1
+  permission_handler: ^11.3.1
+  flutter_secure_storage: ^9.2.2
+  flutter_tts: ^4.2.0
+  file_picker: ^8.1.4
+  path_provider: ^2.1.5
+  pdfx: ^2.8.0
+  printing: ^5.13.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
