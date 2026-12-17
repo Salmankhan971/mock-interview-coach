@@ -16,6 +16,15 @@ subprojects {
     project.layout.buildDirectory.value(newSubprojectBuildDir)
 }
 subprojects {
+    if (name != "app") {
+        afterEvaluate {
+            extensions.findByName("android")?.withGroovyBuilder {
+                "setCompileSdk"(36)
+            }
+        }
+    }
+}
+subprojects {
     project.evaluationDependsOn(":app")
 }
 
